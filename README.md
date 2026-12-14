@@ -82,7 +82,13 @@ Normal use (scanning, terminal, remote desktop, overview) does **not** need admi
 Only *local SD card flashing* does, and the app offers a "Restart as administrator" button when
 you get there. The file is not code-signed, so SmartScreen may warn you ("More info → Run anyway").
 
-A **winget** package has been submitted and is under review ([microsoft/winget-pkgs#451835](https://github.com/microsoft/winget-pkgs/pull/451835)); until it is merged, install from Releases. Microsoft Store packaging is prepared in [`packaging/`](packaging/). The exe is not code-signed yet, hence the SmartScreen prompt.
+You can also install with **winget**:
+
+```
+winget install MilkteaTW1.piscout
+```
+
+The winget package can be a few versions behind; Releases always has the newest one. Microsoft Store packaging is prepared in [`packaging/`](packaging/). The exe is not code-signed yet, hence the SmartScreen prompt.
 
 **Remote re-imaging requires a Pi that still boots and has SSH enabled.** A completely
 blank SD card cannot be seen on the network by any software; flash it once from this
@@ -337,7 +343,13 @@ Have a different model or OS version? Please [report a compatibility result](../
 
 > 檔案沒有簽章，SmartScreen 可能警告，按「其他資訊 → 仍要執行」。
 
-**winget** 套件已送出審核（[microsoft/winget-pkgs#451835](https://github.com/microsoft/winget-pkgs/pull/451835)），合併之前請從 Releases 下載；Microsoft Store 的上架素材已備妥於 [`packaging/`](packaging/)。目前尚未簽章，所以會看到 SmartScreen 提示。
+也可以用 **winget** 安裝：
+
+```
+winget install MilkteaTW1.piscout
+```
+
+winget 上的版本可能落後幾版，最新版一律在 Releases。Microsoft Store 的上架素材已備妥於 [`packaging/`](packaging/)。目前尚未簽章，所以會看到 SmartScreen 提示。
 
 ## 第一次連上樹莓派
 
